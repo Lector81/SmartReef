@@ -1,0 +1,9 @@
+# Wyniki kompilacji Arduino IDE
+build/
+*.elf
+*.map
+
+# Pliki systemowe i edytora
+.vscode/
+.DS_Store
+Thumbs.db
