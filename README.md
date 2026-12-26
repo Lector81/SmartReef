@@ -130,10 +130,6 @@ SmartReef/
 └── firmware/              # gotowe pliki do wgrania
 ```
 
-## Zobacz też
-
-[**SmartPool**](https://github.com/Lector81/SmartPool): sterownik basenu dla SUPLA.
-
 ## Wsparcie projektu
 
 SmartReef jest darmowy. Jeśli Ci się przydaje i chcesz wesprzeć jego rozwój, możesz przekazać dowolną darowiznę:
