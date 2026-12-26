@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="24" viewBox="0 0 144 24" role="img" aria-label="Ostrzeżenie">
+  <g fill="none" stroke="#bf8700" stroke-width="1.8" stroke-linejoin="round"><path d="M10 4.5 L17.5 18.5 H2.5 Z"/></g>
+  <g fill="#bf8700" font-family="-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-weight="600">
+    <text x="10" y="17" font-size="11" text-anchor="middle">!</text>
+    <text x="25" y="17.5" font-size="16">Ostrzeżenie</text>
+  </g>
+</svg>

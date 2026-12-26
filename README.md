@@ -38,11 +38,11 @@ SmartReef pilnuje temperatury wody, steruje oświetleniem według harmonogramu i
 | 23 | Dioda stanu |
 | 0 | Przycisk konfiguracji SUPLA |
 
-> **ℹ️ Informacja**
+> <img src="docs/informacja.svg" alt="Informacja" height="24">
 >
 > GPIO 1 to także linia TX portu szeregowego. Na czas wgrywania programu kablem odłącz czujniki DS18B20.
 
-> **⚠️ Ostrzeżenie**
+> <img src="docs/ostrzezenie.svg" alt="Ostrzeżenie" height="24">
 >
 > Oświetlenie i chłodzenie są zasilane napięciem sieciowym i pracują w pobliżu wody. Instalację powinien wykonać uprawniony elektryk, z wyłącznikiem różnicowoprądowym i odpowiednią obudową.
 
@@ -75,7 +75,7 @@ SmartReef pilnuje temperatury wody, steruje oświetleniem według harmonogramu i
 
 Po wyłączeniu kanału **Harmonogram oświetlania** lampami sterujesz ręcznie.
 
-> **❗ Ważne**
+> <img src="docs/wazne.svg" alt="Ważne" height="24">
 >
 > Nastawy scen to umowne kody. Jeśli jednak termostat pracuje w trybie tygodniowym, ta sama wartość jest też zadaną temperaturą wody. Aby utrzymywać stałą temperaturę, zostaw termostat w trybie ręcznym.
 
@@ -96,7 +96,7 @@ Pierwsze wgranie za pomocą [esptool](https://github.com/espressif/esptool):
 esptool --chip esp32 write_flash 0x0 firmware/SmartReef-v1.0-full.bin
 ```
 
-> **🛑 Uwaga**
+> <img src="docs/uwaga.svg" alt="Uwaga" height="24">
 >
 > Plik `full` nadpisuje całą pamięć, także zapisane ustawienia. Do aktualizacji działającego sterownika używaj pliku bez `full` w nazwie.
 
@@ -126,6 +126,7 @@ Strony `/smartreef` i `/update` nie wymagają logowania. Używaj sterownika w za
 SmartReef/
 ├── SmartReef.ino          # główny program
 ├── HTTPUpdateServer.h     # strona aktualizacji firmware
+├── docs/                  # grafiki do README
 └── firmware/              # gotowe pliki do wgrania
 ```
 
