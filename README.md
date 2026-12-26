@@ -38,10 +38,12 @@ SmartReef pilnuje temperatury wody, steruje oświetleniem według harmonogramu i
 | 23 | Dioda stanu |
 | 0 | Przycisk konfiguracji SUPLA |
 
-> [!NOTE]
+> **ℹ️ Informacja**
+>
 > GPIO 1 to także linia TX portu szeregowego. Na czas wgrywania programu kablem odłącz czujniki DS18B20.
 
-> [!WARNING]
+> **⚠️ Ostrzeżenie**
+>
 > Oświetlenie i chłodzenie są zasilane napięciem sieciowym i pracują w pobliżu wody. Instalację powinien wykonać uprawniony elektryk, z wyłącznikiem różnicowoprądowym i odpowiednią obudową.
 
 ## Kanały w SUPLA
@@ -73,7 +75,8 @@ SmartReef pilnuje temperatury wody, steruje oświetleniem według harmonogramu i
 
 Po wyłączeniu kanału **Harmonogram oświetlania** lampami sterujesz ręcznie.
 
-> [!IMPORTANT]
+> **❗ Ważne**
+>
 > Nastawy scen to umowne kody. Jeśli jednak termostat pracuje w trybie tygodniowym, ta sama wartość jest też zadaną temperaturą wody. Aby utrzymywać stałą temperaturę, zostaw termostat w trybie ręcznym.
 
 ## Instalacja
@@ -93,7 +96,8 @@ Pierwsze wgranie za pomocą [esptool](https://github.com/espressif/esptool):
 esptool --chip esp32 write_flash 0x0 firmware/SmartReef-v1.0-full.bin
 ```
 
-> [!CAUTION]
+> **🛑 Uwaga**
+>
 > Plik `full` nadpisuje całą pamięć, także zapisane ustawienia. Do aktualizacji działającego sterownika używaj pliku bez `full` w nazwie.
 
 ### Samodzielna kompilacja
@@ -128,3 +132,12 @@ SmartReef/
 ## Zobacz też
 
 [**SmartPool**](https://github.com/Lector81/SmartPool): sterownik basenu dla SUPLA.
+
+## Wsparcie projektu
+
+SmartReef jest darmowy. Jeśli Ci się przydaje i chcesz wesprzeć jego rozwój, możesz przekazać dowolną darowiznę:
+
+* [PayPal](https://www.paypal.com/paypalme/Lector)
+* [buycoffee.to](https://buycoffee.to/lector)
+
+Darowizna jest dobrowolna i niczego nie odblokowuje: wszystkie funkcje są dostępne dla każdego. Dziękuję!
